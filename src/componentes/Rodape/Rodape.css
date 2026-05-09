@@ -1,0 +1,13 @@
+.rodape {
+    background-color: #0023FF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    color: #FFFFFF;
+    margin: 8px;
+    padding: 12px;
+}
+
+.rodape img {    
+    padding: 8px;
+}
